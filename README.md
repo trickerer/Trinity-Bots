@@ -1,6 +1,6 @@
 ### This mod was last updated:
-### TC: 13 Dec 2026, [b63bcd21c8](https://github.com/trickerer/TrinityCore-3.3.5-with-NPCBots/commit/b63bcd21c8)
-### AC: 13 Dec 2026, [fe4bcf6861](https://github.com/trickerer/AzerothCore-wotlk-with-NPCBots/commit/fe4bcf6861)
+### TC: 19 Dec 2026, [842d926ee3](https://github.com/trickerer/TrinityCore-3.3.5-with-NPCBots/commit/842d926ee3)
+### AC: 19 Dec 2026, [0769bbe3da](https://github.com/trickerer/AzerothCore-wotlk-with-NPCBots/commit/0769bbe3da)
 ### Update schedule: every Saturday 05:00 AM UTC+0
 
 ### Have questions? Found a bug? [Issues](https://github.com/trickerer/Trinity-Bots/issues)
